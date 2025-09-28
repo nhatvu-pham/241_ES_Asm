@@ -14,7 +14,7 @@
 //fill your username                   
 #define AIO_USERNAME    "abcdphamvau124"
 //fill your key
-#define AIO_KEY         "aio_cpiB54I0PzEEPt9acT0xIw8qQjjv"
+#define AIO_KEY         ""
 
 //UART Command processing
 #define TEMP_COMMAND_LEN 5
